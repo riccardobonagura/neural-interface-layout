@@ -1,0 +1,24 @@
+{
+  "xyz": [
+    5.8,
+    5.8,
+    0.8175
+  ],
+  "complete": [
+    6.4,
+    6.4,
+    1.6425
+  ],
+  "backing_z": 0.655,
+  "deck_um": 570,
+  "floor_um": 530,
+  "RF_um": 475,
+  "return_um": 280,
+  "reverse_um": 35,
+  "core_um": 12.5,
+  "clearance_um": 15,
+  "margin_um": 53.5,
+  "RF_feed_ohm": 0.017430459961202037,
+  "RF_added_ohm": 0.48596933521498553,
+  "ESL_nH": 6.203650000000001
+}

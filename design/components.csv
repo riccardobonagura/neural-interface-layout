@@ -1,0 +1,16 @@
+reference,count,function,part_or_model,electrical_parameters,body_or_selection
+E01-E16,16,Recording contact,Pt,One contact per channel,150 um diameter
+P04,1,Recording reference,Open Pt perimeter,Dedicated ECOG_REF net,350 um band
+L01-L25,25,Optical stimulation,Emitter diode with 10 ohm series resistance,2.55 mA command and 2.50 mA minimum plateau,0.50 x 0.10 x 0.09 mm
+POWER_SINK,1,Power and LED current sinks,Integrated die,3.85 V regulated bus with 25 independent sink branches,3.14 x 2.85 mm die thinned to 50 um
+Yang,1,Digital processor,Die,DATA SCLK FRAME WAKE,2.25 x 2.25 mm die thinned to 50 um
+GUARD,1,Rail supervision,Custom die,3.70 V cutoff,0.90 x 0.80 mm die thinned to 50 um
+AFE,1,Recording and conversion,Integrated die floorplan,16 buffered channels with 16-to-1 mux and shared driver and SAR ADC,4.80 x 5.60 mm die thinned to 50 um
+RB01-RB16,16,Passive bias return to VCM,Ohmite HVC0402,10 Gohm each,Maximum selected thickness 280 um
+THIN01-THIN14,14,Supply reservoir,Murata GRM033R60J475ME05D,4.7 uF nameplate and 0.4 uF effective each with 0.25 ohm series resistance,Maximum selected thickness 350 um
+CFLY CANA CRF CCORE,4,Local capacitors,Murata GRM033R60J104KE19D,100 nF each,330 um maximum
+C1,1,Tuning from P10 to TAP,Murata GRM1555C1H152GA01,1500 pF C0G 50 V +/-2%,Maximum selected thickness 475 um
+C2,1,Tuning from TAP to P11 with bridge across C2,Murata GRM1555C1H751GA01,750 pF C0G 50 V +/-2%,Maximum selected thickness 475 um
+RX,1,Receiver winding,Printed spiral,13.56 MHz and 258.588 nH assumed with 0.348 ohm DC resistance,8 turns x 140 um width with 35 um copper per face
+Backing,1,Magnetic sheet,IFL04-050NB dimensional assumption,Magnetic response requires measurement,50 um material with two 10 um bonds
+Reader,1,External excitation,Four aligned loops,3.5 A RMS full and 1.1 A RMS idle with 6.102586 nH mutual inductance at 15 mm,Loop radii 25.5 / 23.5 / 21.5 / 19.5 mm

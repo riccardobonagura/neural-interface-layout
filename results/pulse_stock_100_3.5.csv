@@ -1,0 +1,2 @@
+pulse,start_s,min_monitor_V,min_plateau_mA,max_plateau_mA,pre_next_V,gate_area_us,observed_handoff_us,max_off_mA,credited
+1,0.0002,3.178280981997,0.45632043527370003,2.546755358781,3.849919916184,9999.999999999998,100.00650000000002,5.551115123126e-14,0

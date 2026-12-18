@@ -1,0 +1,6 @@
+# Python 3.11+  |  The quick check uses only the standard library.
+numpy>=2.0,<3
+matplotlib>=3.9,<4
+klayout>=0.30.4,<0.31
+shapely>=2.0,<3
+# The simulation also needs the ngspice executable (tested with version 47).

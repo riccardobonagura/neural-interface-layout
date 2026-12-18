@@ -1,0 +1,3 @@
+name,X_mm,Y_mm,diameter_um,post_diameter_um,radial_um,backing_web_um,start_mm,stop_mm
+riser_C1.1,5.28,1.165,160,100,30,40.0,0.655,0.7475
+riser_C2.2,5.28,3.555,160,100,30,40.0,0.655,0.7475

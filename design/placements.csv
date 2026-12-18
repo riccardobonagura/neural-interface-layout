@@ -1,0 +1,41 @@
+ref,bw,bh,height,attach,basis,x,y,w,h,deg,tier,z,top,family,face
+POWER_SINK,3.14,2.85,0.05,0.02,"8.95 mm2: full 4.28 + 4.62 mm2 body budgets, common pad frame and separated wells; no merger area credit",-0.2,2.12,2.95,3.24,90,0,0.15,0.22,,
+Yang,2.25,2.25,0.05,0.02,"2.25 mm square, 50 um courtyard margin, thinned to 50 um, 20 um assembled join, 9 abstract 80 um bumps",-0.115,-0.23,2.35,2.35,90,0,0.15,0.22,,
+GUARD,0.9,0.8,0.05,0.02,"custom rail supervisor, proof load and backscatter control allowance",2.75,4.315,0.9,1.0,90,0,0.15,0.22,guard,
+THIN11,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,3.905,0.9,0.52,0,0,0.15,0.515,thin,
+THIN13,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,2.75,2.64,0.9,0.52,180,0,0.15,0.515,thin,
+THIN06,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,2.75,3.16,0.9,0.52,0,0,0.15,0.515,thin,
+THIN04,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,2.845,0.9,0.52,0,0,0.15,0.515,thin,
+THIN01,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,0.195,0.9,0.52,180,0,0.15,0.515,thin,
+THIN12,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,2.75,3.68,0.9,0.52,0,0,0.15,0.515,thin,
+THIN10,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,2.315,0.9,0.52,180,0,0.15,0.515,thin,
+CFLY,0.63,0.33,0.33,0.015,"Murata GRM033R60J104KE19D, 100 nF; assumed lands, 70 nF operating sensitivity",2.775,2.14,0.85,0.48,180,0,0.15,0.495,,
+THIN05,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,-0.335,0.9,0.52,0,0,0.15,0.515,thin,
+THIN14,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,4.435,0.9,0.52,180,0,0.15,0.515,thin,
+THIN03,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,1.255,0.9,0.52,180,0,0.15,0.515,thin,
+THIN08,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,1.785,0.9,0.52,0,0,0.15,0.515,thin,
+THIN07,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,3.375,0.9,0.52,180,0,0.15,0.515,thin,
+CANA,0.63,0.33,0.33,0.015,"Murata GRM033R60J104KE19D, 100 nF; assumed lands, 70 nF operating sensitivity",4.705,4.155,0.48,0.85,270,0,0.15,0.495,,
+THIN09,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,2.79,-0.31,0.52,0.9,270,0,0.15,0.515,thin,
+THIN02,0.69,0.39,0.35,0.015,GRM033R60J475ME05D,3.65,0.725,0.9,0.52,0,0,0.15,0.515,thin,
+CRF,0.63,0.33,0.33,0.015,"Murata GRM033R60J104KE19D, 100 nF; assumed lands, 70 nF operating sensitivity",2.81,0.675,0.48,0.85,90,0,0.15,0.495,,
+CCORE,0.63,0.33,0.33,0.015,"Murata GRM033R60J104KE19D, 100 nF; assumed lands, 70 nF operating sensitivity",4.705,-0.31,0.48,0.85,90,0,0.15,0.495,,
+AFE,4.8,5.6,0.05,0.02,Recording + ADC + command timing and local address logic,-0.32,-0.34999999999999964,4.8999999999999995,5.699999999999999,0,2,0.57,0.64,,
+C1,1.05,0.55,0.475,0.015,GRM1555C1H152GA01 1500pF 2%,4.565,0.85,0.72,1.5,90,0,0.15,0.64,,
+C2,1.05,0.55,0.475,0.015,GRM1555C1H751GA01 750pF 2%,4.565,2.37,0.72,1.5,90,0,0.15,0.64,,
+RB01,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,-0.3,1.5,0.7,0,1,0.53,0.235,,down
+RB02,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,0.4,1.5,0.7,0,1,0.53,0.235,,down
+RB03,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,1.1,1.5,0.7,0,1,0.53,0.235,,down
+RB04,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,1.8,1.5,0.7,0,1,0.53,0.235,,down
+RB05,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,2.5,1.5,0.7,0,1,0.53,0.235,,down
+RB06,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,3.2,1.5,0.7,0,1,0.53,0.235,,down
+RB07,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,3.9,1.5,0.7,0,1,0.53,0.235,,down
+RB08,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",-0.14,4.6,1.5,0.7,0,1,0.53,0.235,,down
+RB09,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,-0.3,1.5,0.7,0,1,0.53,0.235,,down
+RB10,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,0.4,1.5,0.7,0,1,0.53,0.235,,down
+RB11,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,1.1,1.5,0.7,0,1,0.53,0.235,,down
+RB12,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,1.8,1.5,0.7,0,1,0.53,0.235,,down
+RB13,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,2.5,1.5,0.7,0,1,0.53,0.235,,down
+RB14,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,3.2,1.5,0.7,0,1,0.53,0.235,,down
+RB15,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,3.9,1.5,0.7,0,1,0.53,0.235,,down
+RB16,1.09,0.55,0.28,0.015,"Ohmite HVC0402 10G, L max 1.09 mm, W max 0.55 mm, T catalog max 0.35 mm and selected max 0.28 mm",1.37,4.6,1.5,0.7,0,1,0.53,0.235,,down

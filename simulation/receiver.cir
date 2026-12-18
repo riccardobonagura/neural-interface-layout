@@ -1,0 +1,32 @@
+Loaded tapped receiver, A=P10, B=P11. All four bridge junctions
+.temp 37
+.options method=gear reltol=2e-5 abstol=1e-10 chgtol=1e-16
+Cstray A B .2p
+Rdc1 A TAP 1G
+Rdc2 TAP B 1G
+Vemf src B SIN(0 2.5735730975789077 13560000.0)
+Rseries src mid 0.539181542284397
+Lrx mid A 2.585879263608248e-07
+R1 A x1 0.28298466760749275
+L1 x1 y1 6.203650000000001n
+C1 y1 TAP 1500p
+R2 TAP x2 0.28298466760749275
+L2 x2 y2 6.203650000000001n
+C2 y2 B 750p
+D1 TAP dc bridge
+D2 B dc bridge
+D3 0 TAP bridge
+D4 0 B bridge
+Vcommon cm 0 1.925
+Rref B cm 100Meg
+.model bridge D(Is=1u N=1.1 Rs=.5 Cjo=2p Tt=0 Tnom=37)
+Vbus dc 0 3.85
+.control
+set num_threads=1
+set wr_singlescale
+set numdgt=12
+tran 3.8409537856440514e-10 1.924778761061947e-05 1.607669616519174e-05 3.8409537856440514e-10
+wrdata wave i(Vbus) i(Lrx) v(src,B) i(L2) v(y1,TAP) v(y2,B) v(TAP) v(B)
+quit
+.endc
+.end

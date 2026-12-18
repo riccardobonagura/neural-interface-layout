@@ -1,0 +1,10 @@
+{
+  "gds_layers": 78,
+  "different_layers": [],
+  "terminals": 239,
+  "pin_groups": 75,
+  "isolated_supports": 11,
+  "routed_levels": 29,
+  "opens": [],
+  "shorts": []
+}

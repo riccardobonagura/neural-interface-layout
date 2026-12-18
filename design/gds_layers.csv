@@ -1,0 +1,79 @@
+GDS_layer,datatype,description,shapes
+2,0,Glass traces metal (−130 µm),1
+3,0,Carrier 01 metal (0–4 µm),81
+4,0,Carrier 02 metal (7–11 µm),50
+5,0,Carrier 03 metal (14–18 µm),369
+6,0,Carrier 04 metal (21–25 µm),7
+7,0,Carrier 05 metal (28–32 µm),481
+8,0,Carrier 06 metal (35–39 µm),4
+9,0,Carrier 07 metal (42–46 µm),465
+10,0,Carrier 08 metal (49–53 µm),4
+11,0,Carrier 09 metal (56–60 µm),858
+12,0,Carrier 10 metal (63–67 µm),646
+13,0,Carrier 11 metal (70–74 µm),113
+14,0,Carrier 12 metal (77–81 µm),1
+15,0,Carrier 13 metal (84–90 µm),64
+16,0,Carrier 14 metal (93–99 µm),97
+17,0,Carrier 15 metal (102–108 µm),72
+18,0,Carrier 16 metal (111–115 µm),142
+19,0,Carrier 17 metal (118–122 µm),302
+20,0,Carrier 18 metal (125–129 µm),298
+21,0,Carrier 19 metal (132–136 µm),86
+22,0,Carrier 20 metal (139–143 µm),47
+23,0,Carrier 21 metal (146–150 µm),105
+24,0,Interposer 01 metal (530–534 µm),32
+25,0,Interposer 02 metal (539–543 µm),18
+26,0,Interposer 03 metal (548–552 µm),24
+27,0,Interposer 04 metal (557–561 µm),16
+28,0,Interposer 05 metal (566–570 µm),52
+29,0,Reverse leads metal (730–765 µm),2
+100,0,Through-glass vias at electrode surface,17
+101,0,Glass traces via sections,34
+102,0,Carrier 01 via sections,90
+103,0,Carrier 02 via sections,143
+104,0,Carrier 03 via sections,124
+105,0,Carrier 04 via sections,55
+106,0,Carrier 05 via sections,101
+107,0,Carrier 06 via sections,51
+108,0,Carrier 07 via sections,101
+109,0,Carrier 08 via sections,55
+110,0,Carrier 09 via sections,150
+111,0,Carrier 10 via sections,212
+112,0,Carrier 11 via sections,229
+113,0,Carrier 12 via sections,229
+114,0,Carrier 13 via sections,118
+115,0,Carrier 14 via sections,120
+116,0,Carrier 15 via sections,125
+117,0,Carrier 16 via sections,132
+118,0,Carrier 17 via sections,141
+119,0,Carrier 18 via sections,138
+120,0,Carrier 19 via sections,128
+121,0,Carrier 20 via sections,129
+122,0,Carrier 21 via sections,153
+123,0,Interposer 01 via sections,85
+124,0,Interposer 02 via sections,61
+125,0,Interposer 03 via sections,52
+126,0,Interposer 04 via sections,53
+127,0,Interposer 05 via sections,28
+128,0,Reverse leads via sections,2
+200,0,Component bodies,40
+201,0,Component references,40
+202,0,Assembly outline,1
+205,0,Glass,1
+206,0,Carrier envelope,1
+207,0,Lower bond,1
+208,0,Magnetic sheet,1
+209,0,Upper bond,1
+210,0,Receiver flex,1
+211,0,Lid envelope,1
+220,0,Emitters,25
+221,0,LED contacts,50
+222,0,Mechanical supports,11
+223,0,Recording electrodes,16
+224,0,Open Pt reference,5
+230,0,Receiver spiral,1
+231,0,Spiral vias,2
+237,0,Interposer,1
+239,0,Interposer posts,25
+241,0,RF feeds,2
+242,0,Backing bores,2

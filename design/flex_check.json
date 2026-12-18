@@ -1,0 +1,8 @@
+{
+  "turn_gap": 0.06734268126721152,
+  "reverse_gap": 0.7316145059146084,
+  "top_um": 35,
+  "reverse_um": 35,
+  "core_um": 12.5,
+  "cover_um_each": 5
+}
